@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List &copy; @lvkimm </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+        <div class="form-container">
+            <div class="input-group">
+                <input type="text" id="todoInput" placeholder="Add a todo..." />
+                <input type="date" id="dateInput" />
+                <button id="addBtn">+</button>
+            </div>
+            <div class="filter-container">
+                <select id="taskFilter">
+                    <option value="all">Filter</option>
+                    <option value="all">All Tasks</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+                <button id="deleteAllBtn">Delete All</button>
+                <div class="theme-toggle">
+                    <button id="themeToggleBtn">
+                        <i id="sunMoonIcon" class="fas fa-sun"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="todoList">
+                <tr><td colspan="4" class="no-tasks">No task found</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="js/script.js"></script>
+
+    <footer class="footer">
+        <small>&copy; 2025 Kimberly Lvina. All rights reserved.</small>
+    </footer>
+</body>
+</html>
